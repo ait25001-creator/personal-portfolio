@@ -84,8 +84,7 @@ body {
   border: 1px solid transparent;
   border-radius: 6px;
   font-weight: 600;
-  transition: background-color 0.2s ease,
-              border-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .site-nav a:hover,
@@ -228,9 +227,7 @@ li::marker {
   text-decoration: none;
   font-weight: 700;
   overflow-wrap: break-word;
-  transition: background-color 0.2s ease,
-              color 0.2s ease,
-              box-shadow 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .button:hover,
@@ -293,8 +290,7 @@ a:focus-visible {
   border: 1px solid var(--border);
   border-radius: 14px;
   box-shadow: var(--shadow);
-  transition: box-shadow 0.2s ease,
-              border-color 0.2s ease;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 @media (hover: hover) {
@@ -323,7 +319,7 @@ a:focus-visible {
 }
 
 /* ==================================================
-   SUBSECTION HEADINGS
+   CARD SUBSECTION HEADINGS
    ================================================== */
 
 .card h3 {
@@ -393,8 +389,8 @@ main > section:last-child {
 }
 
 /* ==================================================
-   PORTFOLIO REFINEMENTS
-   About Me and Projects & Goals pages
+   PORTFOLIO PAGE REFINEMENTS
+   About Me and Projects & Goals
    ================================================== */
 
 .portfolio-page {
@@ -422,7 +418,7 @@ main > section:last-child {
   max-width: 760px;
 }
 
-/* Cleaner Card Layout */
+/* Compact Card Layout */
 
 .portfolio-page .card-grid {
   gap: 1.25rem;
@@ -558,7 +554,7 @@ main > section:last-child {
 
 /* Work in Progress Label */
 
-.portfolio-page .project-status {
+.portfolio-page .card .project-status {
   align-self: flex-start;
   padding: 0.25rem 0.65rem;
   background: #fff4dd;
@@ -581,11 +577,13 @@ main > section:last-child {
   margin-top: 0;
   padding: 0.55rem 0.85rem;
   background: var(--navy);
-  border-color: var(--navy);
+  border: 2px solid var(--navy);
   color: var(--white);
   font-size: 0.85rem;
+  font-weight: 700;
   border-radius: 6px;
   text-align: center;
+  text-decoration: none;
 }
 
 .portfolio-page .project-actions a:hover {
@@ -644,7 +642,6 @@ main > section:last-child {
    ================================================== */
 
 @media (max-width: 700px) {
-
   .site-header {
     flex-direction: column;
     padding: 1rem;
@@ -736,7 +733,6 @@ main > section:last-child {
    ================================================== */
 
 @media (prefers-reduced-motion: reduce) {
-
   .card,
   .button,
   .site-nav a,
